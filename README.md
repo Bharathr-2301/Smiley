@@ -216,7 +216,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## OUTPUT
 
-![alt text](../image.png)
+![alt text](image.png)
 
 
 ## RESULT
